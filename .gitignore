@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyo
+*.pyd
+.env
+
+# Docker (keep screenshots; ignore local logs if any)
+logs/
